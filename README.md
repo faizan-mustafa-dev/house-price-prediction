@@ -60,6 +60,7 @@ Polynomial Regression severely overfitted due to feature explosion
 Feature scaling improved stability of regression models
 
 ## 📂 Project Structure
+```
 house-price-prediction/
 │
 ├── data/
@@ -79,6 +80,7 @@ house-price-prediction/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
+```
 
 ## 💾 Results Summary
 Achieved ~90% R² score with Linear Regression
