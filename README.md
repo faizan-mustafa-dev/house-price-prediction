@@ -60,19 +60,25 @@ Polynomial Regression severely overfitted due to feature explosion
 Feature scaling improved stability of regression models
 
 ## 📂 Project Structure
-data/
-├── raw/
-├── processed/
-
-notebooks/
-├── 01_data_understanding.ipynb
-├── 02_eda.ipynb
-├── 03_data_cleaning.ipynb
-├── 04_model_training.ipynb
-
-src/
-models/
-reports/
+house-price-prediction/
+│
+├── data/
+│ ├── raw/
+│ ├── processed/
+│
+├── notebooks/
+│ ├── 01_data_understanding.ipynb
+│ ├── 02_eda.ipynb
+│ ├── 03_data_cleaning.ipynb
+│ ├── 04_model_training.ipynb
+│
+├── src/
+├── models/
+├── reports/
+│
+├── README.md
+├── requirements.txt
+└── .gitignore
 
 ## 💾 Results Summary
 Achieved ~90% R² score with Linear Regression
