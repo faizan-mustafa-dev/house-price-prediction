@@ -63,14 +63,14 @@ Feature scaling improved stability of regression models
 house-price-prediction/
 │
 ├── data/
-│ ├── raw/
-│ ├── processed/
+│   ├── raw/
+│   ├── processed/
 │
 ├── notebooks/
-│ ├── 01_data_understanding.ipynb
-│ ├── 02_eda.ipynb
-│ ├── 03_data_cleaning.ipynb
-│ ├── 04_model_training.ipynb
+│   ├── 01_data_understanding.ipynb
+│   ├── 02_eda.ipynb
+│   ├── 03_data_cleaning.ipynb
+│   ├── 04_model_training.ipynb
 │
 ├── src/
 ├── models/
